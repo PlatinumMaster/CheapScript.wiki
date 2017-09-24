@@ -15,7 +15,8 @@ As you can see, I have posted a header here. Every script you make with this sys
 ```R
 .align 2
 .text 
-.thumb```
+.thumb
+```
 
 These three settings each tell the assembler exactly how to export the script. These should not be changed unless otherwise designated.
 
